@@ -19,7 +19,10 @@
         "mcVersion": "1.21.1",
         "version": "21.1.248"
       },
-      "server": null,
+      "server": {
+        "ip": "edora-rp-s2.mine.fun",
+        "port": 22681
+      },
       "order": 10,
       "createdAt": "2026-12-15T23:22:11.416Z",
       "publishedAt": "2026-12-15T23:26:58.475Z"
