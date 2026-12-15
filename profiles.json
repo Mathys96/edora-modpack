@@ -8,11 +8,11 @@
       "eyebrow": "",
       "tagline": "Rejoins l'aventure dès maintenant",
       "description": "",
-      "status": "draft",
+      "status": "open",
       "closedMessage": "",
       "accent": "#ff5c8a",
       "accent2": "#e08fe6",
-      "banner": null,
+      "banner": "https://raw.githubusercontent.com/Mathys96/edora-modpack/main/profiles/berkraft/launcher-backgrounds/bg-mxpbx4v4-72e6.jpg",
       "logo": null,
       "loader": {
         "type": "neoforge",
@@ -21,7 +21,8 @@
       },
       "server": null,
       "order": 10,
-      "createdAt": "2026-12-15T23:22:11.416Z"
+      "createdAt": "2026-12-15T23:22:11.416Z",
+      "publishedAt": "2026-12-15T23:26:58.475Z"
     }
   ]
 }
