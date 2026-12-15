@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "id": "berkraft",
+      "name": "Berkraft",
+      "modpackName": "Berkraft",
+      "eyebrow": "",
+      "tagline": "Rejoins l'aventure dès maintenant",
+      "description": "",
+      "status": "draft",
+      "closedMessage": "",
+      "accent": "#ff5c8a",
+      "accent2": "#e08fe6",
+      "banner": null,
+      "logo": null,
+      "loader": {
+        "type": "neoforge",
+        "mcVersion": "1.21.1",
+        "version": "21.1.248"
+      },
+      "server": null,
+      "order": 10,
+      "createdAt": "2026-12-15T23:22:11.416Z"
+    }
+  ]
+}
